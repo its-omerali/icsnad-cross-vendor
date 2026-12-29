@@ -1,11 +1,10 @@
-# icsnad-cross-vendor
+# Cross-Vendor Cross-Plant Flow Level Attack Detectors for Industrial Control Systems
 
-Code and result files for the paper
+Code and result files for the research paper:
 
 > O. Ali, A. Bani Ahmad and M. K. Ishak, "Cross-Vendor and Cross-Plant
 > Transferability of Flow-Level Attack Detectors in Industrial Control
-> Systems", submitted to the 5th International Conference on Communication
-> Networks and Machine Learning (CNML 2027).
+> Systems".
 
 The study trains eight flow-level attack detectors on the traffic of two
 controller vendors of the ICS-NAD corpus and tests them on the third vendor
