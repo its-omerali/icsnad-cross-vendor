@@ -1,0 +1,50 @@
+{
+ "rotation": "ABB",
+ "seed": 0,
+ "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+ "threads": 1,
+ "torch": "2.15.0+cu132",
+ "detectors": {
+  "logistic_regression": {
+   "fit_seconds": 0.20725361600011638,
+   "latency_ms": 0.07072100015648175,
+   "model_bytes": 856
+  },
+  "random_forest": {
+   "fit_seconds": 8.556075426999996,
+   "latency_ms": 10.809752000000117,
+   "model_bytes": 3660259
+  },
+  "xgboost": {
+   "fit_seconds": 1.8249276389999523,
+   "latency_ms": 0.21242849993541313,
+   "model_bytes": 257579
+  },
+  "lightgbm": {
+   "fit_seconds": 4.2962473990000944,
+   "latency_ms": 0.3934355000865253,
+   "model_bytes": 2827702
+  },
+  "mlp": {
+   "fit_seconds": 6.320132668000042,
+   "latency_ms": 0.16369699994811526,
+   "model_bytes": 179756
+  },
+  "isolation_forest": {
+   "fit_seconds": 0.34821428500004004,
+   "latency_ms": 6.141046000038841,
+   "model_bytes": 1748770
+  },
+  "autoencoder": {
+   "fit_seconds": 2.4395934290000696,
+   "latency_ms": 0.0917639998760933,
+   "model_bytes": 44026
+  },
+  "ft_transformer": {
+   "fit_seconds": 331.8503872670001,
+   "latency_ms": 0.6109784999352996,
+   "model_bytes": 59712,
+   "parameters": 12242
+  }
+ }
+}

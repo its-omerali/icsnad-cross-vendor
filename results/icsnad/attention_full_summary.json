@@ -1,0 +1,17 @@
+{
+ "ABB": {
+  "test_AP_retrained": 0.9867382456623575,
+  "test_AP_stored_seed0": 0.9867382517587984,
+  "n_flows": 78729
+ },
+ "Schneider": {
+  "test_AP_retrained": 0.9531075282194724,
+  "test_AP_stored_seed0": 0.953107525671501,
+  "n_flows": 91988
+ },
+ "Siemens": {
+  "test_AP_retrained": 0.9607067334760047,
+  "test_AP_stored_seed0": 0.9607067334718503,
+  "n_flows": 20404
+ }
+}

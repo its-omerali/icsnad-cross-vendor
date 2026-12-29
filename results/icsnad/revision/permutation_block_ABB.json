@@ -1,0 +1,24 @@
+{
+ "training_max_rWinTCP": 8192.0,
+ "benign_test_flows": 62723,
+ "benign_test_flows_above_training_max": 57631,
+ "attack_test_flows_above_training_max": 0,
+ "runs": {
+  "highest": {
+   "permutation": 5,
+   "test_AP": 0.9160865938782334,
+   "block_median": 0.4445160571771676,
+   "block_iqr": 0.03358305958266111,
+   "attack_median": 0.509238483490436,
+   "share_attack_above_block_median": 0.9760714731975509
+  },
+  "lowest": {
+   "permutation": 6,
+   "test_AP": 0.11851791226955576,
+   "block_median": 0.5908088698361728,
+   "block_iqr": 0.006557333859611991,
+   "attack_median": 0.49050147872397415,
+   "share_attack_above_block_median": 0.0
+  }
+ }
+}

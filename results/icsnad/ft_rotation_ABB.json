@@ -1,0 +1,96 @@
+{
+  "rotation": "ABB",
+  "detector": "ft_transformer",
+  "config": {
+    "d_model": 24,
+    "n_layers": 2,
+    "n_heads": 4,
+    "ff_dim": 48,
+    "dropout": 0.1,
+    "epochs": 5,
+    "batch_size": 512,
+    "lr": 0.002,
+    "optimiser": "adam",
+    "weight_decay": 1e-05,
+    "use_group_embedding": true
+  },
+  "n_train": 93754,
+  "n_val": 18638,
+  "n_test": 78729,
+  "attack_rate_train": 0.4390212684258805,
+  "attack_rate_val": 0.36307543727867797,
+  "attack_rate_test": 0.2033050083196789,
+  "threshold_rule": "maximum F1 on the validation set",
+  "seeds": [
+    {
+      "seed": 0,
+      "val_AP": 0.6040102747022045,
+      "test_AP": 0.9867382456623575,
+      "test_AUC": 0.9960078239915329,
+      "test_F1": 0.9511907877518974,
+      "test_precision": 0.9983518747424804,
+      "test_recall": 0.9082843933524928,
+      "test_F1_youden": 0.9511907877518974,
+      "threshold": 0.5234218835830688,
+      "fit_seconds": 542.5215857028961
+    },
+    {
+      "seed": 1,
+      "val_AP": 0.6430702505820011,
+      "test_AP": 0.9891368160616748,
+      "test_AUC": 0.9924627380088875,
+      "test_F1": 0.9814180618975139,
+      "test_precision": 0.9964584674822924,
+      "test_recall": 0.9668249406472573,
+      "test_F1_youden": 0.9814180618975139,
+      "threshold": 0.6382864713668823,
+      "fit_seconds": 733.8545899391174
+    },
+    {
+      "seed": 2,
+      "val_AP": 0.6511657604349267,
+      "test_AP": 0.9989912620438848,
+      "test_AUC": 0.999699106326351,
+      "test_F1": 0.9936720756844809,
+      "test_precision": 0.9964815280221161,
+      "test_recall": 0.9908784205922779,
+      "test_F1_youden": 0.9936720756844809,
+      "threshold": 0.5834591388702393,
+      "fit_seconds": 707.3615217208862
+    }
+  ],
+  "aggregate": {
+    "val_AP": {
+      "mean": 0.6327487619063774,
+      "std": 0.020588181157045946
+    },
+    "test_AP": {
+      "mean": 0.991622107922639,
+      "std": 0.005301987635917017
+    },
+    "test_AUC": {
+      "mean": 0.9960565561089237,
+      "std": 0.0029544359552991055
+    },
+    "test_F1": {
+      "mean": 0.9754269751112974,
+      "std": 0.01785282044501187
+    },
+    "test_precision": {
+      "mean": 0.9970972900822963,
+      "std": 0.0008871752736640195
+    },
+    "test_recall": {
+      "mean": 0.955329251530676,
+      "std": 0.03468483323798657
+    },
+    "test_F1_youden": {
+      "mean": 0.9754269751112974,
+      "std": 0.01785282044501187
+    },
+    "fit_seconds": {
+      "mean": 661.2458991209666,
+      "std": 84.64462027933075
+    }
+  }
+}

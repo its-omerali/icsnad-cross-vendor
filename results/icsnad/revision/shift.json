@@ -1,0 +1,62 @@
+{
+ "ABB": {
+  "benign": {
+   "flows": 62723,
+   "share_vector_in_training": 0.06034469014556064,
+   "nn_distance_median": 35.42644500732422,
+   "nn_distance_q1": 35.177425384521484,
+   "nn_distance_q3": 35.65939140319824,
+   "share_nn_distance_zero": 0.06433333333333334,
+   "sample": 3000
+  },
+  "attack": {
+   "flows": 16006,
+   "share_vector_in_training": 0.44533300012495314,
+   "nn_distance_median": 0.0013638791861012578,
+   "nn_distance_q1": 0.0,
+   "nn_distance_q3": 4.733382701873779,
+   "share_nn_distance_zero": 0.449,
+   "sample": 3000
+  }
+ },
+ "Schneider": {
+  "benign": {
+   "flows": 53235,
+   "share_vector_in_training": 0.05986662909739833,
+   "nn_distance_median": 14.364350318908691,
+   "nn_distance_q1": 5.540532469749451,
+   "nn_distance_q3": 20.81742286682129,
+   "share_nn_distance_zero": 0.045,
+   "sample": 3000
+  },
+  "attack": {
+   "flows": 38753,
+   "share_vector_in_training": 0.3082342012231311,
+   "nn_distance_median": 0.2981490194797516,
+   "nn_distance_q1": 0.0,
+   "nn_distance_q3": 5.879212856292725,
+   "share_nn_distance_zero": 0.303,
+   "sample": 3000
+  }
+ },
+ "Siemens": {
+  "benign": {
+   "flows": 11230,
+   "share_vector_in_training": 0.2095280498664292,
+   "nn_distance_median": 0.17059363424777985,
+   "nn_distance_q1": 0.17059363424777985,
+   "nn_distance_q3": 13.63824987411499,
+   "share_nn_distance_zero": 0.188,
+   "sample": 3000
+  },
+  "attack": {
+   "flows": 9174,
+   "share_vector_in_training": 0.5300850228907783,
+   "nn_distance_median": 4.76837158203125e-07,
+   "nn_distance_q1": 0.0,
+   "nn_distance_q3": 0.007829562528058887,
+   "share_nn_distance_zero": 0.2643333333333333,
+   "sample": 3000
+  }
+ }
+}

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "icsnad-cross-vendor"
+authors:
+  - family-names: Ali
+    given-names: Omer
+  - family-names: Bani Ahmad
+    given-names: Ashraf
+  - family-names: Ishak
+    given-names: Mohamad Khairi
+repository-code: "https://github.com/oa-SETU/icsnad-cross-vendor"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Cross-Vendor and Cross-Plant Transferability of Flow-Level Attack Detectors in Industrial Control Systems"
+  authors:
+    - family-names: Ali
+      given-names: Omer
+    - family-names: Bani Ahmad
+      given-names: Ashraf
+    - family-names: Ishak
+      given-names: Mohamad Khairi
+  conference:
+    name: "5th International Conference on Communication Networks and Machine Learning (CNML 2027)"
+  year: 2027
+  notes: "Submitted"
